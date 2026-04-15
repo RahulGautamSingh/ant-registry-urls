@@ -11,7 +11,7 @@
 
     <!-- Dependencies without any custom registry -->
     <artifact:dependencies pathId="other.classpath">
-        <dependency groupId="com.google.guava" artifactId="guava" version="31.1-jre"/>
+        <dependency groupId="com.google.guava" artifactId="guava" version="33.6.0-jre"/>
     </artifact:dependencies>
 
     <target name="build">
