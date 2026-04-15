@@ -6,7 +6,7 @@
     <artifact:dependencies pathId="main.classpath" settingsFile="build/settings.xml">
         <remoteRepository url="https://repo.maven.apache.org/maven2"/>
         <dependency groupId="junit" artifactId="junit" version="4.13.2" scope="test"/>
-        <dependency groupId="org.apache.commons" artifactId="commons-lang3" version="3.12.0"/>
+        <dependency groupId="org.apache.commons" artifactId="commons-lang3" version="3.20.0"/>
     </artifact:dependencies>
 
     <!-- Dependencies without any custom registry -->
