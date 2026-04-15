@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="registry-test" default="build" basedir="."
+         xmlns:artifact="antlib:org.apache.maven.resolver.internal.ant">
+
+    <!-- Dependencies with settingsFile pointing to Maven settings.xml -->
+    <artifact:dependencies pathId="main.classpath" settingsFile="build/settings.xml">
+        <remoteRepository url="https://repo.maven.apache.org/maven2"/>
+        <dependency groupId="junit" artifactId="junit" version="4.13.2" scope="test"/>
+        <dependency groupId="org.apache.commons" artifactId="commons-lang3" version="3.12.0"/>
+    </artifact:dependencies>
+
+    <!-- Dependencies without any custom registry -->
+    <artifact:dependencies pathId="other.classpath">
+        <dependency groupId="com.google.guava" artifactId="guava" version="31.1-jre"/>
+    </artifact:dependencies>
+
+    <target name="build">
+        <echo message="Build with registry URLs"/>
+    </target>
+</project>
